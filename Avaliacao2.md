@@ -171,8 +171,18 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 > **🖼️ PRINTS:** `q3_netstat_antes.png`, `q3_regra_virtualbox.png`, `q3_netstat_listening.png` e `q3_ssh_w.png`.
 
 *   **Sua resposta:**
-    [Comandos, prints e interpretação]
+    Após executar o comando Netstat, esse foi o resultado (Tive que adaptar o comando para o linux, pois em casa meu computador usa ubuntu)
+    ![virtualbox](/prints/Resultado_Netstat_Primeira_Tentativa.png)
+    
+    Preenchi com a regra no redirecionamento de portas
+    ![virtualbox](/prints/Regra-Redirecionamento-De-Portas.png)
 
+    E agora a porta está escutando
+    ![virtualbox](/prints/Netstat_Escutando.png)
+
+    Esse é o resuldado da sessão SSH
+    ![virtualbox](/prints/Resultado_SSH.png)
+    
 ---
 
 ### 👥 QUESTÃO 4: Criação dos Usuários
