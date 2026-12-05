@@ -291,11 +291,11 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 
     Fiz com que as pastas pertençam ao Administrador e aos seus respectivos grupos.
 
-    ![virtualbox](/prints/Placeholder1.png)
+    ![virtualbox](/prints/Resultado_Chown-Chmod.png)
 
     Em seguida, criei o README.txt, deixei o Administrador como dono e setei as respectivas permissões do grupo e nenhuma permissão ao usuário
 
-    ![virtualbox](/prints/Placeholder2.png)
+    ![virtualbox](/prints/Criação_README.png)
 ---
 
 ### 📝 QUESTÃO 8: Ficha de Inscrição de Cada Participante (`su -`)
