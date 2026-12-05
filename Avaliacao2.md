@@ -234,7 +234,10 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 > **🖼️ PRINTS:** `q5_grupos.png` mostrando os comandos de criação/associação e as saídas do `id` e do `getent`.
 
 *   **Sua resposta:**
-    [Comandos, prints e interpretação]
+
+    Após adicionar todos os usuários, eu montei os grupos e verifiquei a lista, esse foi o resultado:
+
+    ![virtualbox](/prints/Amostra_Dos_Grupos.png)
 
 ---
 
