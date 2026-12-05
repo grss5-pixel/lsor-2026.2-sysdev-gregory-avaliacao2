@@ -262,8 +262,14 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 > **🖼️ PRINTS:** `q6_fhs.png` (raiz e links simbólicos) e `q6_mkdir_ls_r.png` (árvore criada).
 
 *   **Sua resposta:**
-    [Comandos, prints e interpretação]
 
+    Fiz os comandos pedidos e esse foi o resuldado
+
+    ![virtualbox](/prints/Vendo_LS.png)
+
+    Criei a arvore pedida e essa foi o resultado
+
+    ![virtualbox](/prints/Pastas_Grupos.png)
 ---
 
 ### 🔒 QUESTÃO 7: Donos e Permissões das Pastas
