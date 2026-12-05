@@ -207,7 +207,14 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 > **🖼️ PRINTS:** `q4_adduser.png` (criação do **seu** usuário) e `q4_usuarios.png` (saída do `tail`).
 
 *   **Sua resposta:**
-    [Comandos, prints e interpretação]
+
+    Adicionei meu próprio Usuário, em seguida, adicionei o restante das pessoas.
+
+    ![virtualbox](/prints/Adicionando_Meu_Usuário.png)
+
+    E verifiquei a lista de usuários
+
+    ![virtualbox](/prints/Lista_Usuários.png)
 
 ---
 
