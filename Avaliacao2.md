@@ -214,7 +214,7 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 
     E verifiquei a lista de usuários
 
-    ![virtualbox](/prints/Lista_Usuários.png)
+    ![virtualbox](/prints/Lista-Usuários.png)
 
 ---
 
