@@ -418,7 +418,21 @@ A coordenação precisa de uma lista com todos os inscritos, que só a equipe we
 > **🖼️ PRINTS:** `q10_fichas.png` (os `sudo cat`), `q10_nano.png` (o arquivo aberto no `nano`), `q10_head_tail.png` (o `cat`, o `head` e o `tail`), `q10_permissoes.png` (`ls -l` antes e depois) e `q10_teste_bruno_carla.png`.
 
 *   **Sua resposta:**
-    [Comandos, prints e interpretação. Diga em uma frase por que `bruno` consegue ler a lista e `carla` não.]
 
+    Realizei as consultas usando Cat e esses foram os resultados:
+
+    ![virtualbox](/prints/Lista_CAT.png)
+
+    Em seguida, criei o Inscritos.txt e ficou assim:
+
+    ![virtualbox](/prints/Inscrições_Hackathon.png)
+
+    E verifiquei o Cat, Head e Tail:
+
+    ![virtualbox](/prints/Resultados_Cat_Head-Tail.png)
+
+    Em seguida, verifiquei as permissões do Inscritos.txt
+
+    
 ---
 *Fim da Avaliação. Confira se o `Avaliacao2.md` e todos os prints da pasta `prints/` estão no seu repositório e envie o link direto deste arquivo no formulário indicado pelo professor, dentro do prazo.*
