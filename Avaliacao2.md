@@ -361,8 +361,23 @@ Usando sempre **`su -`**, execute os testes abaixo e mostre o resultado de cada 
 > **🖼️ PRINTS:** `q9_teste_a.png`, `q9_teste_b.png`, `q9_teste_c.png` e `q9_teste_d.png`. O prompt do usuário precisa aparecer em cada print.
 
 *   **Sua resposta:**
-    [Comandos, prints e, para cada teste, uma frase explicando por que o acesso foi permitido ou negado]
 
+    Primeiro, eu acessei o perfil da Ana e a permissão da Ana para editar o README.txt estava funcionando
+
+    ![virtualbox](/prints/Revisao_Ana.png)
+
+    Depois, acessei a pasta web e mobile, não tinha permissão para acessar a pasta Mobile mas a web eu consegui acessar
+
+    ![virtualbox](/prints/Permissao_Negada_Ana.png)
+
+    Após isso, testei com o visitante, não tive permissão para acessar nenhum das pastas
+
+    ![virtualbox](/prints/Permissao_Negada_Visitante.png)
+
+    Depois, acessando agora com o meu perfil, consegui acessar as 2 pastas e usar o LS
+
+    ![virtualbox](/prints/Gregory_Permitido.png)
+    
 ---
 
 ### 📋 QUESTÃO 10: Lista de Inscritos, Permissões do Arquivo e Filtros de Linhas
