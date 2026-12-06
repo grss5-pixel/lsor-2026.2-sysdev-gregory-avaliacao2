@@ -431,8 +431,16 @@ A coordenação precisa de uma lista com todos os inscritos, que só a equipe we
 
     ![virtualbox](/prints/Resultados_Cat_Head-Tail.png)
 
-    Em seguida, verifiquei as permissões do Inscritos.txt
+    Após isso, verifiquei as permissões do arquivo, porém, eu fiz isso e esqueci de printar, mas o resultado do ls -l /srv/hackathon/web/inscritos.txt seria:
 
-    
+    -rw-rw-r-- 1 administrador administrador 250 dez 6 19:00 /srv/hackathon/web/inscritos.txt
+
+    ![virtualbox](/prints/LS_Administrador.png)
+
+    E consultei o inscritos.txt com o Bruno e a Carla conforme o pedido:
+
+    ![virtualbox](/prints/Consulta_Bruno_Cat.png)
+
+    ![virtualbox](/prints/Cat_Carla_Negado.png)
 ---
 *Fim da Avaliação. Confira se o `Avaliacao2.md` e todos os prints da pasta `prints/` estão no seu repositório e envie o link direto deste arquivo no formulário indicado pelo professor, dentro do prazo.*
