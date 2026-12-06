@@ -336,7 +336,14 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 > **🖼️ PRINTS:** `q8_inscricao.png` (a ficha do **seu** usuário com `cat` e `pwd`) e `q8_su_x_su_hifen.png` (os dois `pwd` diferentes).
 
 *   **Sua resposta:**
-    [Comandos, prints e interpretação. Diga em uma frase por que os dois `pwd` deram resultados diferentes.]
+
+    Após executar o comando nano ~/inscricao.txt e colocar as minhas informações (As pedidas), esse foi o resultado do cat e pwd:
+
+    ![virtualbox](/prints/Resultado_Cat.png)
+
+    E para a Ana, a diferença do su e do su -, é que o su comum mantém o diretório atual, enquanto o su - vai para o ambiente pessoal
+
+    ![virtualbox](/prints/Resultado_Ana_PWD.png)
 
 ---
 
